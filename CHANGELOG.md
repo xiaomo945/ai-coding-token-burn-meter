@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 - 2026-12-26
+
+- Replaced `onStartupFinished` with lazy `workspaceContains` (`package.json`, `mcp.json`, `.mcp.json`, `.cursorrules`, `CLAUDE.md`, `AGENTS.md`) and command triggers while keeping live status bar burn metering automatic on project open.
+- Preserved `852b9bd` store/web links and added above-the-fold Free vs `$9/$19/$49` comparison table with Open VSX UTM attribution.
+
 ## 1.0.0 - 2026-12-26
 
 - Initial release of AI Coding Token Burn Meter & Cost Guard for VS Code, Cursor, Windsurf, and VSCodium.

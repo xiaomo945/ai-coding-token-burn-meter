@@ -7,13 +7,14 @@
 
 Stop runaway **$100-$400/mo AI coding bills** in Cursor, Windsurf, Claude Code, and VS Code with a **100% local zero-upload live token & USD burn meter**. Company card friendly: instant Creem PDF/VAT receipt for 60-second expense reimbursement.
 
-> **Free Local Live Meter + Free Browser Calculator & Pro FinOps Packs:**
-> - **Free Online MCP Token Cost Calculator**: [tryouraitools.com/tools/mcp-token-calculator/](https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=github&utm_medium=readme&utm_campaign=token_burn_meter)
-> - **30-Day MCP & FinOps Starter Pass ($9 one-time, no auto-renew via Creem)**: [Get $9 Starter Pass](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)
-> - **MCP Security & FinOps Starter ($19/mo via Creem)**: [Get $19/mo Starter](https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1)
-> - **MCP Pro Annual ($49/yr via Creem)**: [Get $49/yr Pro](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv)
-> - **Hosted SecOps & FinOps Pro ($49/mo via Creem)**: [Get $49/mo FinOps Pro](https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw)
-> - **Company Card Reimbursement**: Run `Token Burn Meter: Copy 60s Manager Expense Note (PDF/VAT Receipt)` in Command Palette.
+| Tier | Capabilities Included | Price | Instant Action (Company Card VAT Receipt) |
+| :--- | :--- | :---: | :--- |
+| **Free Live Meter + Calculator** | Live Status Bar USD burn meter, prompt-cache breaker lint & MCP schema minifier preview | `$0` | [Free Online Calculator](https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
+| **30-Day MCP Starter Pass** | 30-Day MCP & FinOps Pass (no auto-renew) + Pro SARIF FinOps CI export | **`$9` / 30d** | [Get $9 Starter Pass via Creem](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
+| **MCP Security & FinOps Starter** | Recurring team MCP security + token budget guard (`$19/mo` or `$49/yr` Annual Pro) | **`$19/mo` / `$49/yr`** | [Starter ($19/mo)](https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) · [Annual Pro ($49/yr)](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
+| **Hosted SecOps & FinOps Pro** | 15,000 live Hosted SecOps & prompt-cache optimization calls/mo | **`$49` / mo** | [Get $49/mo FinOps Pro](https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
+
+> **60-Second Expense Approval**: Run `Token Burn Meter: Copy 60s Manager Expense Note (PDF/VAT Receipt)` in Command Palette.
 
 ## Why Developers Burn $100-$400/mo Without Realizing
 
