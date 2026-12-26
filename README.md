@@ -1,5 +1,10 @@
 # AI Coding Token Burn Meter & Cost Guard (Open VSX, VS Code & GitHub Action)
 
+- **Install on VS Code Marketplace**: [marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter)
+- **Install on Open VSX (Cursor / Windsurf / VSCodium)**: [open-vsx.org/extension/flyinghippo/ai-coding-token-burn-meter](https://open-vsx.org/extension/flyinghippo/ai-coding-token-burn-meter)
+- **GitHub Marketplace Action**: [github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard](https://github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard)
+- **Free Companion Web Tool**: [tryouraitools.com/tools/mcp-token-calculator/](https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=github&utm_medium=readme&utm_campaign=token_burn_meter)
+
 Stop runaway **$100-$400/mo AI coding bills** in Cursor, Windsurf, Claude Code, and VS Code with a **100% local zero-upload live token & USD burn meter**. Company card friendly: instant Creem PDF/VAT receipt for 60-second expense reimbursement.
 
 > **Free Local Live Meter + Free Browser Calculator & Pro FinOps Packs:**
