@@ -1,0 +1,53 @@
+name: 'AI Coding Token Burn Meter & Cost Guard'
+description: 'CI/CD FinOps PR gate that catches bloated .cursorrules/CLAUDE.md, oversized MCP tool schemas, and prompt-cache breakers before merge.'
+author: 'Flying Hippo Tech'
+branding:
+  icon: 'dollar-sign'
+  color: 'orange'
+inputs:
+  path:
+    description: 'Directory or file path to audit'
+    required: false
+    default: '.'
+  max-rules-tokens:
+    description: 'Max token budget for always-on instruction files (.cursorrules, CLAUDE.md, AGENTS.md)'
+    required: false
+    default: '2500'
+  max-file-tokens:
+    description: 'Max token budget for single source/config files'
+    required: false
+    default: '8000'
+  fail-on:
+    description: 'Fail threshold: critical, high, warn, or none'
+    required: false
+    default: 'critical'
+  sarif-output:
+    description: 'Optional SARIF 2.1.0 output path'
+    required: false
+    default: ''
+  json:
+    description: 'Output machine-readable JSON (true or false)'
+    required: false
+    default: 'false'
+runs:
+  using: 'composite'
+  steps:
+    - name: Run AI Coding Token Burn Meter
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        INPUT_PATH: ${{ inputs.path }}
+        INPUT_MAX_RULES_TOKENS: ${{ inputs.max-rules-tokens }}
+        INPUT_MAX_FILE_TOKENS: ${{ inputs.max-file-tokens }}
+        INPUT_FAIL_ON: ${{ inputs.fail-on }}
+        INPUT_SARIF_OUTPUT: ${{ inputs.sarif-output }}
+        INPUT_JSON: ${{ inputs.json }}
+      run: |
+        ARGS=(--path "$INPUT_PATH" --max-rules-tokens "$INPUT_MAX_RULES_TOKENS" --max-file-tokens "$INPUT_MAX_FILE_TOKENS" --fail-on "$INPUT_FAIL_ON")
+        if [ -n "$INPUT_SARIF_OUTPUT" ]; then
+          ARGS+=(--sarif "$INPUT_SARIF_OUTPUT")
+        fi
+        if [ "$INPUT_JSON" = "true" ]; then
+          ARGS+=(--json)
+        fi
+        node "$ACTION_PATH/src/cli.js" "${ARGS[@]}"

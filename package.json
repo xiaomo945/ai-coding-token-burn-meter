@@ -1,0 +1,114 @@
+{
+  "name": "ai-coding-token-burn-meter",
+  "displayName": "AI Coding Token Burn Meter & Cost Guard",
+  "description": "Live local token & USD burn meter for Cursor, Windsurf, Claude Code & VS Code: tracks context costs, catches bloated .cursorrules/CLAUDE.md/mcp.json schemas & prompt-cache breakers, with a free PR Cost Guard GitHub Action.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/ai-coding-token-burn-meter.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=openvsx&utm_medium=ext&utm_campaign=token_burn_meter",
+  "bugs": {
+    "url": "https://github.com/xiaomo945/ai-coding-token-burn-meter/issues"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "token-counter",
+    "cursor-cost",
+    "claude-code",
+    "mcp-tokens",
+    "llm-cost",
+    "context-window",
+    "openai-tokens",
+    "anthropic",
+    "ai-budget",
+    "prompt-optimizer",
+    "prompt-caching",
+    "windsurf",
+    "finops",
+    "token-meter",
+    "sarif"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "tokenBurnMeter.scanActiveFile",
+        "title": "Token Burn Meter: Analyze Active File Cost & Bloat"
+      },
+      {
+        "command": "tokenBurnMeter.scanWorkspace",
+        "title": "Token Burn Meter: Audit Workspace Context & Ignore Files"
+      },
+      {
+        "command": "tokenBurnMeter.minifyMcpSchema",
+        "title": "Token Burn Meter: Preview MCP Schema Minification Savings"
+      },
+      {
+        "command": "tokenBurnMeter.exportFinOpsReport",
+        "title": "Token Burn Meter: Export FinOps Cost Report & SARIF"
+      },
+      {
+        "command": "tokenBurnMeter.openToolkit",
+        "title": "Token Burn Meter: Open AI Security & FinOps Toolkit"
+      },
+      {
+        "command": "tokenBurnMeter.copyExpenseNote",
+        "title": "Token Burn Meter: Copy 60s Manager Expense Note (PDF/VAT Receipt)"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "token-burn-meter-sidebar",
+          "title": "Token Burn Meter",
+          "icon": "media/sidebar-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "token-burn-meter-sidebar": [
+        {
+          "id": "tokenBurnMeterView",
+          "name": "Live Burn & FinOps Audit"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "AI Coding Token Burn Meter & Cost Guard",
+      "properties": {
+        "tokenBurnMeter.enableCodeLens": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show inline cost-saving CodeLens actions on bloated rules, MCP schemas, and prompt-cache breakers."
+        },
+        "tokenBurnMeter.maxRulesTokens": {
+          "type": "number",
+          "default": 2500,
+          "description": "Warning threshold for always-on instruction files (.cursorrules, CLAUDE.md, AGENTS.md)."
+        },
+        "tokenBurnMeter.maxFileTokens": {
+          "type": "number",
+          "default": 8000,
+          "description": "Warning threshold for single source/config files attached to LLM context."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/meter.test.mjs",
+    "package": "node scripts/build-vsix.mjs"
+  }
+}

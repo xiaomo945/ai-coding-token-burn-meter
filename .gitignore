@@ -1,0 +1,5 @@
+﻿node_modules/
+*.vsix
+.gws-mcp-migration/
+.token-burn-audit/
+
