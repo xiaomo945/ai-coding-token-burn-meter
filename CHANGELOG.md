@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - 2026-12-26
+
+- Upgraded StatusBar click into an interactive FinOps Token Burn & MCP Minifier Webview Panel (`createWebviewPanel`) featuring CSS `blur(4px)` optimization preview, 1-click live `secops-api.tryouraitools.com` gateway check, `$9` 30d Solo / `$49` 90d Team Pass (`prod_1CENIyBiLdpYRZkObnGTce`), and inline `ch_...` activation.
+
 ## 1.0.2 - 2026-12-26
 
 - Added lazy `onLanguage:json`, `jsonc`, and `markdown` activation triggers so standalone `mcp.json`, `.cursorrules`, and `CLAUDE.md` files trigger instant zero-popup StatusBar burn metering.
