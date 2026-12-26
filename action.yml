@@ -1,5 +1,5 @@
 name: 'AI Coding Token Burn Meter & Cost Guard'
-description: 'CI/CD FinOps PR gate that catches bloated .cursorrules/CLAUDE.md, oversized MCP tool schemas, and prompt-cache breakers before merge.'
+description: 'CI FinOps PR gate catching bloated .cursorrules/CLAUDE.md, MCP schemas & prompt-cache breaks.'
 author: 'Flying Hippo Tech'
 branding:
   icon: 'dollar-sign'
