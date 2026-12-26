@@ -2,7 +2,8 @@
 
 Stop runaway **$100-$400/mo AI coding bills** in Cursor, Windsurf, Claude Code, and VS Code with a **100% local zero-upload live token & USD burn meter**. Company card friendly: instant Creem PDF/VAT receipt for 60-second expense reimbursement.
 
-> **Free Local Live Meter + MCP Schema Minifier & Pro FinOps Packs:**
+> **Free Local Live Meter + Free Browser Calculator & Pro FinOps Packs:**
+> - **Free Online MCP Token Cost Calculator**: [tryouraitools.com/tools/mcp-token-calculator/](https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=github&utm_medium=readme&utm_campaign=token_burn_meter)
 > - **30-Day MCP & FinOps Starter Pass ($9 one-time, no auto-renew via Creem)**: [Get $9 Starter Pass](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx)
 > - **MCP Security & FinOps Starter ($19/mo via Creem)**: [Get $19/mo Starter](https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1)
 > - **MCP Pro Annual ($49/yr via Creem)**: [Get $49/yr Pro](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv)
