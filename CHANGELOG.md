@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 - 2026-12-26
+
+- Added lazy `onLanguage:json`, `jsonc`, and `markdown` activation triggers so standalone `mcp.json`, `.cursorrules`, and `CLAUDE.md` files trigger instant zero-popup StatusBar burn metering.
+- Upgraded StatusBar click into an interactive QuickPick with FinOps remediation preview, MCP Schema Minifier, and `$9` Starter Pass options; tightened marketplace description (`<=180` chars) and keywords (10).
+
 ## 1.0.1 - 2026-12-26
 
 - Replaced `onStartupFinished` with lazy `workspaceContains` (`package.json`, `mcp.json`, `.mcp.json`, `.cursorrules`, `CLAUDE.md`, `AGENTS.md`) and command triggers while keeping live status bar burn metering automatic on project open.

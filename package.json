@@ -1,8 +1,8 @@
 {
   "name": "ai-coding-token-burn-meter",
   "displayName": "AI Coding Token Burn Meter & Cost Guard",
-  "description": "Live local token & USD burn meter for Cursor, Windsurf, Claude Code & VS Code: tracks context costs, catches bloated .cursorrules/CLAUDE.md/mcp.json schemas & prompt-cache breakers, with a free PR Cost Guard GitHub Action.",
-  "version": "1.0.1",
+  "description": "Live local token & USD burn meter for Cursor, Windsurf, Claude Code & VS Code: flags bloated .cursorrules, CLAUDE.md, mcp.json & prompt-cache breakers.",
+  "version": "1.0.2",
   "publisher": "flyinghippo",
   "license": "MIT",
   "icon": "media/icon.png",
@@ -28,15 +28,10 @@
     "mcp-tokens",
     "llm-cost",
     "context-window",
-    "openai-tokens",
-    "anthropic",
-    "ai-budget",
     "prompt-optimizer",
     "prompt-caching",
-    "windsurf",
     "finops",
-    "token-meter",
-    "sarif"
+    "token-meter"
   ],
   "main": "./src/extension.js",
   "activationEvents": [
@@ -47,6 +42,9 @@
     "onCommand:tokenBurnMeter.openToolkit",
     "onCommand:tokenBurnMeter.copyExpenseNote",
     "onView:tokenBurnMeterView",
+    "onLanguage:json",
+    "onLanguage:jsonc",
+    "onLanguage:markdown",
     "workspaceContains:**/package.json",
     "workspaceContains:**/mcp.json",
     "workspaceContains:**/.mcp.json",

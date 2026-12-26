@@ -183,7 +183,8 @@ function activate(context) {
     if (updateStatus) {
       treeProvider.update(res);
       const icon = res.summary.critical > 0 || res.summary.high > 0 ? '$(warning)' : '$(flame)';
-      statusBar.text = `${icon} ${formatTokens(res.tokens)} tok | $${res.costs.claudeSonnet.sessionUsd}/50t`;
+      const fixLabel = res.summary.total > 0 ? ' (Fix)' : '';
+      statusBar.text = `${icon} ${formatTokens(res.tokens)} tok | $${res.costs.claudeSonnet.sessionUsd}/50t${fixLabel}`;
       statusBar.tooltip = `~${res.tokens.toLocaleString()} tokens\n50-turn cost: Sonnet $${res.costs.claudeSonnet.sessionUsd} | Opus $${res.costs.claudeOpus.sessionUsd} | GPT-4o $${res.costs.gpt4o.sessionUsd} | Gemini Pro $${res.costs.geminiPro.sessionUsd}`;
     }
     return res;
@@ -249,9 +250,53 @@ function activate(context) {
       await maybePromptReview();
       const msg = `~${res.tokens.toLocaleString()} tokens | 50 turns: Sonnet $${res.costs.claudeSonnet.sessionUsd}, Opus $${res.costs.claudeOpus.sessionUsd}, GPT-4o $${res.costs.gpt4o.sessionUsd} (${res.summary.total} alert(s)).`;
       if (res.summary.total > 0) {
-        const choice = await vscode.window.showWarningMessage(msg, 'Export FinOps Report', 'Get $9 Starter Pass');
-        if (choice === 'Export FinOps Report') vscode.commands.executeCommand('tokenBurnMeter.exportFinOpsReport');
-        if (choice === 'Get $9 Starter Pass') vscode.env.openExternal(vscode.Uri.parse(PASS_9_URL));
+        const hasMcp = res.findings.some((f) => f.code === 'BURN_BLOATED_MCP_SCHEMA');
+        const pick = await vscode.window.showQuickPick(
+          [
+            {
+              label: '$(eye) Preview Token Burn & Bloat Remediation (.md)',
+              description: `~${res.tokens.toLocaleString()} tok | Sonnet $${res.costs.claudeSonnet.sessionUsd}/50t (${res.summary.total} alert(s))`,
+              action: 'preview',
+            },
+            ...(hasMcp
+              ? [{
+                  label: '$(zap) Minify MCP JSON Schema Preview (Cut 30%-60% Tokens)',
+                  description: 'Side-by-side minified mcp.json diff',
+                  action: 'minify',
+                }]
+              : []),
+            {
+              label: '$(file-code) Export Workspace FinOps Cost Report & SARIF',
+              description: 'Writes .token-burn-audit/ Markdown + SARIF 2.1.0',
+              action: 'export',
+            },
+            {
+              label: '$(pass) 30-Day MCP & FinOps Starter Pass - $9 (Creem PDF/VAT Receipt)',
+              description: 'One-time pass, no auto-renew',
+              url: PASS_9_URL,
+            },
+            {
+              label: '$(note) Copy 60s Manager Expense Note (PDF/VAT Receipt)',
+              description: 'Company card reimbursement wording',
+              action: 'expense',
+            },
+          ],
+          { placeHolder: msg },
+        );
+        if (pick?.action === 'preview') {
+          const rel = vscode.workspace.asRelativePath(editor.document.uri).replace(/\\/g, '/');
+          const content = buildFinOpsMarkdown(1, res.tokens, res.findings.map((f) => ({ file: rel, ...f })));
+          const doc = await vscode.workspace.openTextDocument({ language: 'markdown', content });
+          await vscode.window.showTextDocument(doc, vscode.ViewColumn.Beside);
+        } else if (pick?.action === 'minify') {
+          await vscode.commands.executeCommand('tokenBurnMeter.minifyMcpSchema');
+        } else if (pick?.action === 'export') {
+          await vscode.commands.executeCommand('tokenBurnMeter.exportFinOpsReport');
+        } else if (pick?.action === 'expense') {
+          await vscode.commands.executeCommand('tokenBurnMeter.copyExpenseNote');
+        } else if (pick?.url) {
+          vscode.env.openExternal(vscode.Uri.parse(pick.url));
+        }
       } else {
         vscode.window.showInformationMessage(msg);
       }
