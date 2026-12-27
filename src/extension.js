@@ -14,7 +14,6 @@ const TOOLKIT_URL = 'https://tryouraitools.com/tools/vibecheck-rls-claude-audit/
 const KIT_URL = 'https://tryouraitools.com/kit/?utm_source=openvsx&utm_medium=ext&utm_campaign=token_burn_meter';
 const PASS_9_URL = 'https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx';
 const STARTER_19_URL = 'https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1';
-const PRO_49YR_URL = 'https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv';
 const FINOPS_49MO_URL = 'https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw';
 const TEAM_PASS_49_URL = 'https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce';
 const BURN_SECRET_KEY = 'tokenBurnMeter.proBearerKey';
@@ -28,7 +27,6 @@ const EXPENSE_NOTE = [
   'To curb runaway Cursor / Windsurf / Claude Code API token spend ($100-$400/mo per seat) from bloated MCP schemas, oversized .cursorrules/CLAUDE.md files, and prompt-cache breakers, I am requesting company-card reimbursement for:',
   '- 30-Day MCP & FinOps Starter Pass ($9 one-time, no auto-renew): https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx',
   '- MCP Security & FinOps Starter ($19/mo): https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1',
-  '- MCP Pro Annual ($49/yr, 10,000 live checks/mo): https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv',
   '',
   'Creem issues an instant PDF tax/VAT invoice immediately at checkout.',
   'Best regards,'
@@ -440,10 +438,8 @@ function renderBurnWebviewHtml({ relFile, res, unlocked, gatewayStatus = '', fir
         const choice = await vscode.window.showInformationMessage(
           `MCP Schema Minified: ${result.beforeTokens} -> ${result.afterTokens} tokens (-${result.savedPct}%, saves ~$${result.estMonthlyUsdSaved}/mo per 1k Sonnet turns).`,
           'Get $9 Starter Pass',
-          'Get $49/yr Pro'
         );
         if (choice === 'Get $9 Starter Pass') vscode.env.openExternal(vscode.Uri.parse(PASS_9_URL));
-        if (choice === 'Get $49/yr Pro') vscode.env.openExternal(vscode.Uri.parse(PRO_49YR_URL));
       } catch {
         vscode.window.showErrorMessage('Active file is not valid JSON. Open an mcp.json or tools.json schema file to minify.');
       }

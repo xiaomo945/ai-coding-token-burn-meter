@@ -246,7 +246,6 @@ function buildFinOpsMarkdown(scannedFiles, totalTokens, findings) {
     '---',
     '- **30-Day MCP & FinOps Starter Pass ($9 via Creem, no auto-renew)**: https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx',
     '- **MCP Security & FinOps Starter ($19/mo via Creem)**: https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1',
-    '- **MCP Pro Annual ($49/yr via Creem)**: https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv',
     '- **Hosted SecOps & FinOps Pro ($49/mo via Creem)**: https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw',
     '- **VibeCheck & AI Audit Web Tool**: https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=openvsx&utm_medium=ext&utm_campaign=token_burn_meter'
   );
