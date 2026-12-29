@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5 - 2026-12-29
+- Wired live `402/429` JSON parsing in Webview (`error.data.auto_fix_preview`, `checkout_note`, `activate_hint`, `resetAt`) so quota exhaustion shows concise diagnostic details, Creem MoR EU VAT / Beleg note, and 1-field `ch_...` activation.
+- Backfilled missing `1.0.4` changelog header below.
+
+## 1.0.4 - 2026-12-29
+- Unified above-the-fold pricing and quota copy to `2 free calls/day per IP`, `$9` 30d Solo Pass (`prod_34dKCEf27Tx4xWTisGufUx`, zero auto-renew), and `$49` 90d Team Pass (`prod_1CENIyBiLdpYRZkObnGTce`, up to 5 devs, 15,000 calls, zero auto-renew); removed stale `$19/mo`, `$49/mo`, and `$49/yr` offers.
+
 ## 1.0.3 - 2026-12-26
 
 - Upgraded StatusBar click into an interactive FinOps Token Burn & MCP Minifier Webview Panel (`createWebviewPanel`) featuring CSS `blur(4px)` optimization preview, 1-click live `secops-api.tryouraitools.com` gateway check, `$9` 30d Solo / `$49` 90d Team Pass (`prod_1CENIyBiLdpYRZkObnGTce`), and inline `ch_...` activation.
