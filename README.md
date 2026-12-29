@@ -1,5 +1,7 @@
 # AI Coding Token Burn Meter & Cost Guard (Open VSX, VS Code & GitHub Action)
 
+![AI Coding Token Burn Meter & Cost Guard](media/banner.png)
+
 - **Install on VS Code Marketplace**: [marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter)
 - **Install on Open VSX (Cursor / Windsurf / VSCodium)**: [open-vsx.org/extension/flyinghippo/ai-coding-token-burn-meter](https://open-vsx.org/extension/flyinghippo/ai-coding-token-burn-meter)
 - **GitHub Marketplace Action**: [github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard](https://github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard)
@@ -10,8 +12,7 @@ Stop runaway **$100-$400/mo AI coding bills** in Cursor, Windsurf, Claude Code, 
 | Tier | Capabilities Included | Price | Instant Action (Company Card VAT Receipt) |
 | :--- | :--- | :---: | :--- |
 | **Free Live Meter + Calculator** | Live Status Bar USD burn meter, prompt-cache breaker lint & MCP schema minifier preview | `$0` | [Free Online Calculator](https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
-| **30-Day MCP Starter Pass** | 30-Day MCP & FinOps Pass (no auto-renew) + Pro SARIF FinOps CI export | **`$9` / 30d** | [Get $9 Starter Pass via Creem](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
-| **30-Day Solo Pass** | Unlimited local meter + schema minifier + SARIF export + 1,000 live checks (zero auto-renew) | **`$9` / 30d** | [Get $9 Solo Pass](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx) |
+| **30-Day Solo Pass** | Unlimited local meter + schema minifier + SARIF FinOps CI export + 1,000 live checks (zero auto-renew) | **`$9` / 30d** | [Get $9 Solo Pass via Creem](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
 | **90-Day Team Pass** | Up to 5 devs, 15,000 live checks shared across 5 gateways (zero auto-renew) | **`$49` / 90d** | [Get $49 Team Pass](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce) |
 
 > **60-Second Expense Approval**: Run `Token Burn Meter: Copy 60s Manager Expense Note (PDF/VAT Receipt)` in Command Palette.

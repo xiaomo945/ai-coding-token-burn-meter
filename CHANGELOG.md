@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.6 - 2026-12-29
+- Embedded PMM `1200x627` showcase banner (`media/banner.png`) locally inside VSIX above the fold and deduplicated the `$9` 30-Day Solo Pass row in the README pricing table.
+
 ## 1.0.5 - 2026-12-29
 - Wired live `402/429` JSON parsing in Webview (`error.data.auto_fix_preview`, `checkout_note`, `activate_hint`, `resetAt`) so quota exhaustion shows concise diagnostic details, Creem MoR EU VAT / Beleg note, and 1-field `ch_...` activation.
 - Backfilled missing `1.0.4` changelog header below.
