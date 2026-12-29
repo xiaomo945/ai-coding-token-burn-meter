@@ -11,8 +11,8 @@ Stop runaway **$100-$400/mo AI coding bills** in Cursor, Windsurf, Claude Code, 
 | :--- | :--- | :---: | :--- |
 | **Free Live Meter + Calculator** | Live Status Bar USD burn meter, prompt-cache breaker lint & MCP schema minifier preview | `$0` | [Free Online Calculator](https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
 | **30-Day MCP Starter Pass** | 30-Day MCP & FinOps Pass (no auto-renew) + Pro SARIF FinOps CI export | **`$9` / 30d** | [Get $9 Starter Pass via Creem](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
-| **MCP Security & FinOps Starter** | Recurring team MCP security + token budget guard (`$19/mo` or `$49/yr` Annual Pro) | **`$19/mo` / `$49/yr`** | [Starter ($19/mo)](https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) · [Annual Pro ($49/yr)](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
-| **Hosted SecOps & FinOps Pro** | 15,000 live Hosted SecOps & prompt-cache optimization calls/mo | **`$49` / mo** | [Get $49/mo FinOps Pro](https://www.creem.io/product/prod_3jJIDneSqoc7ERfdSgDAFw?utm_source=openvsx&utm_medium=readme&utm_campaign=token_burn_meter) |
+| **30-Day Solo Pass** | Unlimited local meter + schema minifier + SARIF export + 1,000 live checks (zero auto-renew) | **`$9` / 30d** | [Get $9 Solo Pass](https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx) |
+| **90-Day Team Pass** | Up to 5 devs, 15,000 live checks shared across 5 gateways (zero auto-renew) | **`$49` / 90d** | [Get $49 Team Pass](https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce) |
 
 > **60-Second Expense Approval**: Run `Token Burn Meter: Copy 60s Manager Expense Note (PDF/VAT Receipt)` in Command Palette.
 

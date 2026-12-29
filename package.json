@@ -2,7 +2,7 @@
   "name": "ai-coding-token-burn-meter",
   "displayName": "AI Coding Token Burn Meter & Cost Guard",
   "description": "Live local token & USD burn meter for Cursor, Windsurf, Claude Code & VS Code: flags bloated .cursorrules, CLAUDE.md, mcp.json & prompt-cache breakers.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "publisher": "flyinghippo",
   "license": "MIT",
   "icon": "media/icon.png",
