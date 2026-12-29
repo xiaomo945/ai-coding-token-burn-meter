@@ -1,5 +1,7 @@
 # AI Coding Token Burn Meter & Cost Guard (Open VSX, VS Code & GitHub Action)
 
+![AI Coding Token Burn Meter & Cost Guard](docs/ai-coding-token-burn-meter-readme-1200x627.png)
+
 - **Install on VS Code Marketplace**: [marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter)
 - **Install on Open VSX (Cursor / Windsurf / VSCodium)**: [open-vsx.org/extension/flyinghippo/ai-coding-token-burn-meter](https://open-vsx.org/extension/flyinghippo/ai-coding-token-burn-meter)
 - **GitHub Marketplace Action**: [github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard](https://github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard)
