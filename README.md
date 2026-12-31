@@ -49,3 +49,7 @@ Every time you hit Enter in Cursor Composer, Windsurf, or Claude Code, your IDE 
 ## Related Developer Security & FinOps Toolkits
 - **VibeCheck RLS & Claude Security Audit**: [tryouraitools.com/tools/vibecheck-rls-claude-audit/](https://tryouraitools.com/tools/vibecheck-rls-claude-audit/?utm_source=github&utm_medium=readme&utm_campaign=token_burn_meter)
 - **Full 2027 Developer & Compliance Toolkit Catalog**: [tryouraitools.com/kit/](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=token_burn_meter)
+
+## Feedback & Reviews
+
+Found a real issue caught before CI/prod? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.ai-coding-token-burn-meter&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
