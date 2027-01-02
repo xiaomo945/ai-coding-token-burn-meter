@@ -7,7 +7,12 @@
 - **GitHub Marketplace Action**: [github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard](https://github.com/marketplace/actions/ai-coding-token-burn-meter-cost-guard)
 - **Free Companion Web Tool**: [tryouraitools.com/tools/mcp-token-calculator/](https://tryouraitools.com/tools/mcp-token-calculator/?utm_source=github&utm_medium=readme&utm_campaign=token_burn_meter)
 
-Stop runaway **$100-$400/mo AI coding bills** in Cursor, Windsurf, Claude Code, and VS Code with a **100% local zero-upload live token & USD burn meter**. Company card friendly: instant Creem PDF/VAT receipt for 60-second expense reimbursement.
+```bash
+code --install-extension flyinghippo.ai-coding-token-burn-meter
+```
+
+
+Stop runaway **$100-$400/mo AI coding bills** in Cursor, Windsurf, Claude Code, and VS Code with a **100% local zero-upload AI coding token counter, live token & USD burn meter**. Company card friendly: instant Creem PDF/VAT receipt for 60-second expense reimbursement.
 
 | Tier | Capabilities Included | Price | Instant Action (Company Card VAT Receipt) |
 | :--- | :--- | :---: | :--- |
